@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friend Status App</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Friend Status</h1>
+        <div id="status">
+            <p>El thiago ha culiado? <span id="status-text">Loading...</span></p>
+        </div>
+        <form id="subscription-form">
+            <label for="email">Subscribete para saber:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email">
+            <button type="submit">Subscribete</button>
+        </form>
+        <div id="notification"></div>
+    </div>
+    <script src="scripts/app.js"></script>
+</body>
+</html>

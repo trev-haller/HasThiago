@@ -1,0 +1,29 @@
+{
+  "name": "friend-status-app",
+  "version": "1.0.0",
+  "description": "A simple web application to display a friend's relationship status and allow email subscriptions for notifications.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "client": "live-server src",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "body-parser": "^1.19.0",
+    "nodemailer": "^6.4.11",
+    "cors": "^2.8.5",
+    "mongoose": "^5.10.9"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "keywords": [
+    "friend",
+    "status",
+    "subscription",
+    "notification"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
